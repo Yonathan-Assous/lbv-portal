@@ -11,7 +11,7 @@
   const MAIL = 'LBV0585551826@gmail.com', WA = 'https://wa.me/972585182655';
   const L = {
     he: {
-      title: 'מידע משפטי ועזרה', updated: 'עודכן לאחרונה: אוקטובר 2026',
+      title: 'מידע משפטי ועזרה', updated: 'עודכן לאחרונה: דצמבר 2026',
       help: 'עזרה ודיווח על תקלה',
       sections: [
         ['terms', 'תקנון ותנאי שימוש', [
@@ -26,15 +26,19 @@
           'לכל בקשת ביטול או שאלה על החזר, פנו אלינו בוואטסאפ או במייל ונחזור אליכם.',
         ]],
         ['privacy', 'מדיניות פרטיות', [
-          'מה אנחנו אוספים: כשאתם נרשמים לעדכונים או מבקשים הצעת מחיר, אתם מוסרים שם, טלפון ו/או מייל, את סוג השירות שמעניין אתכם, ובבקשת הצעת מחיר גם את פרטי האירוע שכתבתם. מעבר לזה אנחנו לא אוספים עליכם מידע.',
-          'למה: כדי לחזור אליכם ולשלוח לכם עדכונים שביקשתם. אנחנו לא מוכרים ולא מעבירים את הפרטים לאף אחד.',
-          'איפה זה נשמר: באחסון פרטי ונעול, שרק מנהלי האתר יכולים לפתוח אחרי כניסה עם סיסמה. הפרטים לא נשמרים בקוד האתר.',
-          'הסרה: בכל מייל שנשלח יש קישור להסרה מרשימת התפוצה. אפשר גם לבקש מאיתנו למחוק את הפרטים שלכם לגמרי, בוואטסאפ או במייל.',
+          'מה אנחנו מקבלים: כשאתם מבקשים הצעת מחיר או נרשמים כדי לשמוע ראשונים, אתם מוסרים שם, טלפון ו/או מייל, את השירות שמעניין אתכם, ובבקשת הצעת מחיר גם את פרטי האירוע שכתבתם. מעבר לזה לא נאסף עליכם מידע.',
+          'איך זה מגיע אלינו: כשאתם שולחים את הטופס, האתר פותח את וואטסאפ עם הודעה מוכנה. אתם שולחים אותה בעצמכם, מהוואטסאפ שלכם, למספר שלנו 058-518-2655. האתר עצמו לא שומר עותק של מה שמילאתם. אם אתם מתקשרים אלינו או כותבים לנו במייל, אנחנו מקבלים את מה שמסרתם בדרך הזאת.',
+          'איפה הפרטים נשמרים: בשיחות הוואטסאפ שלנו, ואם כתבתם לנו במייל, גם בתיבת המייל שלנו. וואטסאפ הוא שירות של Meta, שחלה עליו מדיניות הפרטיות שלו.',
+          'למה: כדי לחזור אליכם, ואם ביקשתם, לעדכן אתכם על נופשים ואירועים. אנחנו לא מוכרים ולא מעבירים את הפרטים לאף אחד.',
+          'הסרה: בכל רגע אפשר לבקש מאיתנו להפסיק לכתוב לכם או למחוק את הפרטים שלכם, בוואטסאפ או במייל.',
         ]],
         ['cookies', 'מדיניות עוגיות', [
-          'האתר לא משתמש בעוגיות פרסום או מעקב. אנחנו סופרים ביקורים באופן אנונימי, בלי עוגיות ובלי פרטים אישיים, כדי לדעת כמה אנשים נכנסים ואילו חלקים מעניינים אותם.',
-          'הדפדפן שלכם שומר רק את השפה שבחרתם, כדי שהאתר ייפתח בה בפעם הבאה. מנהלי האתר מקבלים עוגייה אחת לכניסה למערכת הניהול.',
-          'הגופנים באתר נטענים משירות הגופנים של גוגל.',
+          'האתר לא שומר עוגיות אצל המבקרים: אין עוגיות פרסום, אין מעקב ואין כלי למדידת כניסות.',
+          'אם בחרתם שפה בבורר השפות, הדפדפן שומר את הבחירה באחסון המקומי שלו (localStorage, בשם "lbv-lang"), בלי שום פרט אישי, כדי שהאתר ייפתח בשפה הזאת בפעם הבאה. אפשר למחוק אותה בכל רגע בהגדרות הדפדפן.',
+          'מנהלי האתר מקבלים עוגייה טכנית אחת, שנדרשת כדי להישאר מחוברים למערכת הניהול. היא לא נשמרת אצל מבקרים.',
+          'הגופנים באתר נטענים מ-Google Fonts (fonts.googleapis.com ו-fonts.gstatic.com): הדפדפן שלכם פונה לשרתים של גוגל, שמקבלים את כתובת ה-IP שלכם. השירות הזה לא שומר עוגיות.',
+          'התמונות והסרטונים מאוחסנים באתר עצמו. הקישורים לוואטסאפ, אינסטגרם, טיקטוק, פייסבוק ויוטיוב הם קישורים רגילים: פונים לשירותים האלה רק אם לוחצים עליהם.',
+          'האתר מאוחסן אצל Vercel, שמטפלת בבקשות הטכניות שנדרשות כדי להציג אותו.',
         ]],
         ['access', 'הצהרת נגישות', [
           'אנחנו רוצים שכל אחד יוכל להשתמש באתר. האתר נבנה עם כתיבה מימין לשמאל בעברית, ניווט מלא במקלדת עם סימון ברור של המקום, טקסט חלופי לתמונות, ניגודיות צבעים גבוהה, והתאמה לטלפון ולמחשב.',
@@ -48,7 +52,7 @@
       wa: 'וואטסאפ', mail: 'מייל',
     },
     fr: {
-      title: 'Informations légales et aide', updated: 'Dernière mise à jour : octobre 2026',
+      title: 'Informations légales et aide', updated: 'Dernière mise à jour : décembre 2026',
       help: 'Aide et signaler un problème',
       sections: [
         ['terms', 'Conditions d’utilisation', [
@@ -63,15 +67,19 @@
           'Pour toute demande d’annulation ou de remboursement, écrivez-nous sur WhatsApp ou par e-mail.',
         ]],
         ['privacy', 'Politique de confidentialité', [
-          'Ce que nous collectons : lorsque vous vous inscrivez aux nouvelles ou demandez un devis, vous nous donnez un nom, un téléphone et/ou un e-mail, le service qui vous intéresse et, pour un devis, les détails de l’événement que vous avez écrits. Rien d’autre.',
-          'Pourquoi : pour vous recontacter et vous envoyer les nouvelles demandées. Nous ne vendons ni ne transmettons vos données à personne.',
-          'Où : dans un stockage privé et verrouillé, accessible uniquement aux administrateurs du site après connexion par mot de passe. Vos données ne figurent pas dans le code du site.',
-          'Retrait : chaque e-mail contient un lien de désinscription. Vous pouvez aussi nous demander d’effacer entièrement vos données, sur WhatsApp ou par e-mail.',
+          'Ce que nous recevons : lorsque vous demandez un devis ou vous inscrivez pour être informé en premier, vous indiquez un nom, un téléphone et/ou un e-mail, le service qui vous intéresse et, pour un devis, les détails de l’événement que vous avez écrits. Rien d’autre n’est collecté sur vous.',
+          'Comment cela nous parvient : en validant le formulaire, le site ouvre WhatsApp avec un message déjà rempli. C’est vous qui l’envoyez, depuis votre propre WhatsApp, à notre numéro +972 58-518-2655. Le site lui-même ne conserve aucune copie de vos réponses. Si vous nous appelez ou nous écrivez par e-mail, nous recevons ce que vous nous transmettez par ce moyen.',
+          'Où vos données sont conservées : dans nos conversations WhatsApp et, si vous nous écrivez par e-mail, dans notre messagerie. WhatsApp est un service de Meta, soumis à sa propre politique de confidentialité.',
+          'Pourquoi : pour vous répondre et, si vous l’avez demandé, vous informer de nos séjours et événements. Nous ne vendons ni ne transmettons vos données à personne.',
+          'Retrait : vous pouvez à tout moment nous demander de ne plus vous écrire ou d’effacer vos données, sur WhatsApp ou par e-mail.',
         ]],
         ['cookies', 'Politique de cookies', [
-          'Le site n’utilise ni cookies publicitaires ni traceurs. Nous comptons les visites de façon anonyme, sans cookies ni données personnelles, pour savoir combien de personnes viennent et ce qui les intéresse.',
-          'Votre navigateur garde seulement la langue choisie, pour rouvrir le site dans cette langue. Les administrateurs reçoivent un seul cookie pour se connecter à l’espace de gestion.',
-          'Les polices du site sont chargées depuis le service de polices de Google.',
+          'Le site ne dépose aucun cookie chez les visiteurs : ni cookie publicitaire, ni traceur, ni outil de mesure d’audience.',
+          'Si vous choisissez une langue avec le sélecteur de langue, votre navigateur enregistre ce choix dans son stockage local (localStorage, clé « lbv-lang »), sans aucune donnée personnelle, pour rouvrir le site dans cette langue. Vous pouvez l’effacer à tout moment dans les réglages de votre navigateur.',
+          'Les administrateurs du site reçoivent un seul cookie technique, nécessaire pour rester connectés à l’espace de gestion. Il n’est jamais déposé chez les visiteurs.',
+          'Les polices du site sont chargées depuis Google Fonts (fonts.googleapis.com et fonts.gstatic.com) : votre navigateur contacte alors les serveurs de Google, qui reçoivent votre adresse IP. Ce service ne dépose pas de cookie.',
+          'Les photos et vidéos sont hébergées sur le site lui-même. Les liens WhatsApp, Instagram, TikTok, Facebook et YouTube sont de simples liens : ces services ne sont contactés que si vous cliquez dessus.',
+          'Le site est hébergé par Vercel, qui traite les requêtes techniques nécessaires à son affichage.',
         ]],
         ['access', 'Déclaration d’accessibilité', [
           'Nous voulons que chacun puisse utiliser ce site : navigation complète au clavier avec un repère bien visible, textes alternatifs pour les images, contrastes élevés, affichage adapté au téléphone et à l’ordinateur.',
@@ -85,7 +93,7 @@
       wa: 'WhatsApp', mail: 'E-mail',
     },
     en: {
-      title: 'Legal information and help', updated: 'Last updated: October 2026',
+      title: 'Legal information and help', updated: 'Last updated: December 2026',
       help: 'Help and report a problem',
       sections: [
         ['terms', 'Terms of use', [
@@ -100,15 +108,19 @@
           'For any cancellation or refund request, write to us on WhatsApp or by email.',
         ]],
         ['privacy', 'Privacy policy', [
-          'What we collect: when you sign up for updates or ask for a quote, you give us a name, a phone number and/or an email, the service you are interested in and, for a quote, the event details you wrote. Nothing else.',
-          'Why: to get back to you and send the updates you asked for. We never sell or pass your details to anyone.',
-          'Where: in private, locked storage that only the site’s administrators can open after signing in with a password. Your details are not kept in the site’s code.',
-          'Removal: every email has an unsubscribe link. You can also ask us to delete your details completely, on WhatsApp or by email.',
+          'What we receive: when you ask for a quote or sign up to hear first, you give a name, a phone number and/or an email, the service you are interested in and, for a quote, the event details you wrote. Nothing else is collected about you.',
+          'How it reaches us: when you send the form, the site opens WhatsApp with a ready-made message. You send it yourself, from your own WhatsApp, to our number +972 58-518-2655. The site itself keeps no copy of what you filled in. If you call us or write to us by email, we receive what you send that way.',
+          'Where your details are kept: in our WhatsApp conversations and, if you write to us by email, in our mailbox. WhatsApp is a Meta service with its own privacy policy.',
+          'Why: to get back to you and, if you asked for it, to tell you about our stays and events. We never sell or pass your details to anyone.',
+          'Removal: you can ask us at any time to stop writing to you or to delete your details, on WhatsApp or by email.',
         ]],
         ['cookies', 'Cookie policy', [
-          'The site uses no advertising or tracking cookies. We count visits anonymously, without cookies or personal data, to know how many people come and what interests them.',
-          'Your browser only keeps the language you chose, so the site opens in it next time. Administrators get a single cookie to sign in to the admin area.',
-          'The site’s fonts are loaded from Google’s font service.',
+          'The site sets no cookies for visitors: no advertising cookies, no trackers and no audience measurement.',
+          'If you pick a language with the language switch, your browser keeps that choice in its local storage (localStorage, key “lbv-lang”), with no personal data, so the site opens in that language next time. You can clear it at any time in your browser settings.',
+          'The site’s administrators get a single technical cookie, needed to stay signed in to the admin area. It is never set for visitors.',
+          'The site’s fonts are loaded from Google Fonts (fonts.googleapis.com and fonts.gstatic.com): your browser then contacts Google’s servers, which receive your IP address. This service sets no cookies.',
+          'Photos and videos are hosted on the site itself. The WhatsApp, Instagram, TikTok, Facebook and YouTube links are plain links: those services are only contacted if you click them.',
+          'The site is hosted by Vercel, which handles the technical requests needed to display it.',
         ]],
         ['access', 'Accessibility statement', [
           'We want everyone to be able to use this site: full keyboard navigation with a clear focus marker, text alternatives for images, high colour contrast, and a layout that works on phones and computers.',
