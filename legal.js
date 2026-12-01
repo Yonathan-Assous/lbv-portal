@@ -11,7 +11,7 @@
   const MAIL = 'LBV0585551826@gmail.com', WA = 'https://wa.me/972585182655';
   const L = {
     he: {
-      title: 'מידע משפטי ועזרה', updated: 'עודכן לאחרונה: אוקטובר 2026',
+      title: 'מידע משפטי ועזרה', updated: 'עודכן לאחרונה: דצמבר 2026',
       help: 'עזרה ודיווח על תקלה',
       sections: [
         ['terms', 'תקנון ותנאי שימוש', [
@@ -32,9 +32,12 @@
           'הסרה: בכל מייל שנשלח יש קישור להסרה מרשימת התפוצה. אפשר גם לבקש מאיתנו למחוק את הפרטים שלכם לגמרי, בוואטסאפ או במייל.',
         ]],
         ['cookies', 'מדיניות עוגיות', [
-          'האתר לא משתמש בעוגיות פרסום או מעקב. אנחנו סופרים ביקורים באופן אנונימי, בלי עוגיות ובלי פרטים אישיים, כדי לדעת כמה אנשים נכנסים ואילו חלקים מעניינים אותם.',
-          'הדפדפן שלכם שומר רק את השפה שבחרתם, כדי שהאתר ייפתח בה בפעם הבאה. מנהלי האתר מקבלים עוגייה אחת לכניסה למערכת הניהול.',
-          'הגופנים באתר נטענים משירות הגופנים של גוגל.',
+          'האתר לא שומר עוגיות אצל המבקרים: אין עוגיות פרסום, אין מעקב ואין כלי למדידת כניסות.',
+          'אם בחרתם שפה בבורר השפות, הדפדפן שומר את הבחירה באחסון המקומי שלו (localStorage, בשם "lbv-lang"), בלי שום פרט אישי, כדי שהאתר ייפתח בשפה הזאת בפעם הבאה. אפשר למחוק אותה בכל רגע בהגדרות הדפדפן.',
+          'מנהלי האתר מקבלים עוגייה טכנית אחת, שנדרשת כדי להישאר מחוברים למערכת הניהול. היא לא נשמרת אצל מבקרים.',
+          'הגופנים באתר נטענים מ-Google Fonts (fonts.googleapis.com ו-fonts.gstatic.com): הדפדפן שלכם פונה לשרתים של גוגל, שמקבלים את כתובת ה-IP שלכם. השירות הזה לא שומר עוגיות.',
+          'התמונות והסרטונים מאוחסנים באתר עצמו. הקישורים לוואטסאפ, אינסטגרם, טיקטוק, פייסבוק ויוטיוב הם קישורים רגילים: פונים לשירותים האלה רק אם לוחצים עליהם.',
+          'האתר מאוחסן אצל Vercel, שמטפלת בבקשות הטכניות שנדרשות כדי להציג אותו.',
         ]],
         ['access', 'הצהרת נגישות', [
           'אנחנו רוצים שכל אחד יוכל להשתמש באתר. האתר נבנה עם כתיבה מימין לשמאל בעברית, ניווט מלא במקלדת עם סימון ברור של המקום, טקסט חלופי לתמונות, ניגודיות צבעים גבוהה, והתאמה לטלפון ולמחשב.',
@@ -48,7 +51,7 @@
       wa: 'וואטסאפ', mail: 'מייל',
     },
     fr: {
-      title: 'Informations légales et aide', updated: 'Dernière mise à jour : octobre 2026',
+      title: 'Informations légales et aide', updated: 'Dernière mise à jour : décembre 2026',
       help: 'Aide et signaler un problème',
       sections: [
         ['terms', 'Conditions d’utilisation', [
@@ -69,9 +72,12 @@
           'Retrait : chaque e-mail contient un lien de désinscription. Vous pouvez aussi nous demander d’effacer entièrement vos données, sur WhatsApp ou par e-mail.',
         ]],
         ['cookies', 'Politique de cookies', [
-          'Le site n’utilise ni cookies publicitaires ni traceurs. Nous comptons les visites de façon anonyme, sans cookies ni données personnelles, pour savoir combien de personnes viennent et ce qui les intéresse.',
-          'Votre navigateur garde seulement la langue choisie, pour rouvrir le site dans cette langue. Les administrateurs reçoivent un seul cookie pour se connecter à l’espace de gestion.',
-          'Les polices du site sont chargées depuis le service de polices de Google.',
+          'Le site ne dépose aucun cookie chez les visiteurs : ni cookie publicitaire, ni traceur, ni outil de mesure d’audience.',
+          'Si vous choisissez une langue avec le sélecteur de langue, votre navigateur enregistre ce choix dans son stockage local (localStorage, clé « lbv-lang »), sans aucune donnée personnelle, pour rouvrir le site dans cette langue. Vous pouvez l’effacer à tout moment dans les réglages de votre navigateur.',
+          'Les administrateurs du site reçoivent un seul cookie technique, nécessaire pour rester connectés à l’espace de gestion. Il n’est jamais déposé chez les visiteurs.',
+          'Les polices du site sont chargées depuis Google Fonts (fonts.googleapis.com et fonts.gstatic.com) : votre navigateur contacte alors les serveurs de Google, qui reçoivent votre adresse IP. Ce service ne dépose pas de cookie.',
+          'Les photos et vidéos sont hébergées sur le site lui-même. Les liens WhatsApp, Instagram, TikTok, Facebook et YouTube sont de simples liens : ces services ne sont contactés que si vous cliquez dessus.',
+          'Le site est hébergé par Vercel, qui traite les requêtes techniques nécessaires à son affichage.',
         ]],
         ['access', 'Déclaration d’accessibilité', [
           'Nous voulons que chacun puisse utiliser ce site : navigation complète au clavier avec un repère bien visible, textes alternatifs pour les images, contrastes élevés, affichage adapté au téléphone et à l’ordinateur.',
@@ -85,7 +91,7 @@
       wa: 'WhatsApp', mail: 'E-mail',
     },
     en: {
-      title: 'Legal information and help', updated: 'Last updated: October 2026',
+      title: 'Legal information and help', updated: 'Last updated: December 2026',
       help: 'Help and report a problem',
       sections: [
         ['terms', 'Terms of use', [
@@ -106,9 +112,12 @@
           'Removal: every email has an unsubscribe link. You can also ask us to delete your details completely, on WhatsApp or by email.',
         ]],
         ['cookies', 'Cookie policy', [
-          'The site uses no advertising or tracking cookies. We count visits anonymously, without cookies or personal data, to know how many people come and what interests them.',
-          'Your browser only keeps the language you chose, so the site opens in it next time. Administrators get a single cookie to sign in to the admin area.',
-          'The site’s fonts are loaded from Google’s font service.',
+          'The site sets no cookies for visitors: no advertising cookies, no trackers and no audience measurement.',
+          'If you pick a language with the language switch, your browser keeps that choice in its local storage (localStorage, key “lbv-lang”), with no personal data, so the site opens in that language next time. You can clear it at any time in your browser settings.',
+          'The site’s administrators get a single technical cookie, needed to stay signed in to the admin area. It is never set for visitors.',
+          'The site’s fonts are loaded from Google Fonts (fonts.googleapis.com and fonts.gstatic.com): your browser then contacts Google’s servers, which receive your IP address. This service sets no cookies.',
+          'Photos and videos are hosted on the site itself. The WhatsApp, Instagram, TikTok, Facebook and YouTube links are plain links: those services are only contacted if you click them.',
+          'The site is hosted by Vercel, which handles the technical requests needed to display it.',
         ]],
         ['access', 'Accessibility statement', [
           'We want everyone to be able to use this site: full keyboard navigation with a clear focus marker, text alternatives for images, high colour contrast, and a layout that works on phones and computers.',
