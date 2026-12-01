@@ -26,10 +26,11 @@
           'לכל בקשת ביטול או שאלה על החזר, פנו אלינו בוואטסאפ או במייל ונחזור אליכם.',
         ]],
         ['privacy', 'מדיניות פרטיות', [
-          'מה אנחנו אוספים: כשאתם נרשמים לעדכונים או מבקשים הצעת מחיר, אתם מוסרים שם, טלפון ו/או מייל, את סוג השירות שמעניין אתכם, ובבקשת הצעת מחיר גם את פרטי האירוע שכתבתם. מעבר לזה אנחנו לא אוספים עליכם מידע.',
-          'למה: כדי לחזור אליכם ולשלוח לכם עדכונים שביקשתם. אנחנו לא מוכרים ולא מעבירים את הפרטים לאף אחד.',
-          'איפה זה נשמר: באחסון פרטי ונעול, שרק מנהלי האתר יכולים לפתוח אחרי כניסה עם סיסמה. הפרטים לא נשמרים בקוד האתר.',
-          'הסרה: בכל מייל שנשלח יש קישור להסרה מרשימת התפוצה. אפשר גם לבקש מאיתנו למחוק את הפרטים שלכם לגמרי, בוואטסאפ או במייל.',
+          'מה אנחנו מקבלים: כשאתם מבקשים הצעת מחיר או נרשמים כדי לשמוע ראשונים, אתם מוסרים שם, טלפון ו/או מייל, את השירות שמעניין אתכם, ובבקשת הצעת מחיר גם את פרטי האירוע שכתבתם. מעבר לזה לא נאסף עליכם מידע.',
+          'איך זה מגיע אלינו: כשאתם שולחים את הטופס, האתר פותח את וואטסאפ עם הודעה מוכנה. אתם שולחים אותה בעצמכם, מהוואטסאפ שלכם, למספר שלנו 058-518-2655. האתר עצמו לא שומר עותק של מה שמילאתם. אם אתם מתקשרים אלינו או כותבים לנו במייל, אנחנו מקבלים את מה שמסרתם בדרך הזאת.',
+          'איפה הפרטים נשמרים: בשיחות הוואטסאפ שלנו, ואם כתבתם לנו במייל, גם בתיבת המייל שלנו. וואטסאפ הוא שירות של Meta, שחלה עליו מדיניות הפרטיות שלו.',
+          'למה: כדי לחזור אליכם, ואם ביקשתם, לעדכן אתכם על נופשים ואירועים. אנחנו לא מוכרים ולא מעבירים את הפרטים לאף אחד.',
+          'הסרה: בכל רגע אפשר לבקש מאיתנו להפסיק לכתוב לכם או למחוק את הפרטים שלכם, בוואטסאפ או במייל.',
         ]],
         ['cookies', 'מדיניות עוגיות', [
           'האתר לא שומר עוגיות אצל המבקרים: אין עוגיות פרסום, אין מעקב ואין כלי למדידת כניסות.',
@@ -66,10 +67,11 @@
           'Pour toute demande d’annulation ou de remboursement, écrivez-nous sur WhatsApp ou par e-mail.',
         ]],
         ['privacy', 'Politique de confidentialité', [
-          'Ce que nous collectons : lorsque vous vous inscrivez aux nouvelles ou demandez un devis, vous nous donnez un nom, un téléphone et/ou un e-mail, le service qui vous intéresse et, pour un devis, les détails de l’événement que vous avez écrits. Rien d’autre.',
-          'Pourquoi : pour vous recontacter et vous envoyer les nouvelles demandées. Nous ne vendons ni ne transmettons vos données à personne.',
-          'Où : dans un stockage privé et verrouillé, accessible uniquement aux administrateurs du site après connexion par mot de passe. Vos données ne figurent pas dans le code du site.',
-          'Retrait : chaque e-mail contient un lien de désinscription. Vous pouvez aussi nous demander d’effacer entièrement vos données, sur WhatsApp ou par e-mail.',
+          'Ce que nous recevons : lorsque vous demandez un devis ou vous inscrivez pour être informé en premier, vous indiquez un nom, un téléphone et/ou un e-mail, le service qui vous intéresse et, pour un devis, les détails de l’événement que vous avez écrits. Rien d’autre n’est collecté sur vous.',
+          'Comment cela nous parvient : en validant le formulaire, le site ouvre WhatsApp avec un message déjà rempli. C’est vous qui l’envoyez, depuis votre propre WhatsApp, à notre numéro +972 58-518-2655. Le site lui-même ne conserve aucune copie de vos réponses. Si vous nous appelez ou nous écrivez par e-mail, nous recevons ce que vous nous transmettez par ce moyen.',
+          'Où vos données sont conservées : dans nos conversations WhatsApp et, si vous nous écrivez par e-mail, dans notre messagerie. WhatsApp est un service de Meta, soumis à sa propre politique de confidentialité.',
+          'Pourquoi : pour vous répondre et, si vous l’avez demandé, vous informer de nos séjours et événements. Nous ne vendons ni ne transmettons vos données à personne.',
+          'Retrait : vous pouvez à tout moment nous demander de ne plus vous écrire ou d’effacer vos données, sur WhatsApp ou par e-mail.',
         ]],
         ['cookies', 'Politique de cookies', [
           'Le site ne dépose aucun cookie chez les visiteurs : ni cookie publicitaire, ni traceur, ni outil de mesure d’audience.',
@@ -106,10 +108,11 @@
           'For any cancellation or refund request, write to us on WhatsApp or by email.',
         ]],
         ['privacy', 'Privacy policy', [
-          'What we collect: when you sign up for updates or ask for a quote, you give us a name, a phone number and/or an email, the service you are interested in and, for a quote, the event details you wrote. Nothing else.',
-          'Why: to get back to you and send the updates you asked for. We never sell or pass your details to anyone.',
-          'Where: in private, locked storage that only the site’s administrators can open after signing in with a password. Your details are not kept in the site’s code.',
-          'Removal: every email has an unsubscribe link. You can also ask us to delete your details completely, on WhatsApp or by email.',
+          'What we receive: when you ask for a quote or sign up to hear first, you give a name, a phone number and/or an email, the service you are interested in and, for a quote, the event details you wrote. Nothing else is collected about you.',
+          'How it reaches us: when you send the form, the site opens WhatsApp with a ready-made message. You send it yourself, from your own WhatsApp, to our number +972 58-518-2655. The site itself keeps no copy of what you filled in. If you call us or write to us by email, we receive what you send that way.',
+          'Where your details are kept: in our WhatsApp conversations and, if you write to us by email, in our mailbox. WhatsApp is a Meta service with its own privacy policy.',
+          'Why: to get back to you and, if you asked for it, to tell you about our stays and events. We never sell or pass your details to anyone.',
+          'Removal: you can ask us at any time to stop writing to you or to delete your details, on WhatsApp or by email.',
         ]],
         ['cookies', 'Cookie policy', [
           'The site sets no cookies for visitors: no advertising cookies, no trackers and no audience measurement.',
