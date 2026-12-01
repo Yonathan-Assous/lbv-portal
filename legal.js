@@ -153,5 +153,5 @@
   const links = document.createElement('nav');
   links.className = 'foot__legal';
   links.innerHTML = L.sections.map(([id, t]) => `<a href="#legal-${id}">${id === 'help' ? '<span class="foot__sos" aria-hidden="true">SOS</span>' : ''}${esc(t)}</a>`).join('');
-  foot.querySelector('.foot__small').before(links);
+  (foot.querySelector('.foot__base') || foot.querySelector('.foot__small')).before(links);
 })();
